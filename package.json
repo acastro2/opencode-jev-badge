@@ -1,0 +1,12 @@
+{
+  "name": "opencode-jev-badge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Jev decisions in the OpenCode TUI: footer badge, toasts and a /jev dialog",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./tui": "./tui.js" },
+  "files": ["index.js", "tui.js", "logic.js"],
+  "scripts": { "test": "node --test" },
+  "peerDependencies": { "@opentui/core": ">=0.5.17" },
+  "license": "MIT"
+}
